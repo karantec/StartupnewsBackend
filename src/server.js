@@ -7,6 +7,7 @@ const path = require("path");
 const connectDB = require("./config/database");
 const category = require("./routes/categoryRoutes");
 const authRoutes = require("./routes/authRoutes");
+const eventRoutes = require("./routes/EventRoutes");
 const bannerRoutes = require("./routes/BannerRoute");
 // const modalDataRoutes = require("./routes/ArchitectureRoutes");
 // const interiorRoutes = require("./routes/InteriorRoutes");
@@ -34,6 +35,7 @@ app.use("/api/auth", cors(corsOptions), authRoutes);
 // app.use("/api/architecture", cors(corsOptions), modalDataRoutes);
 // app.use("/api/interior", interiorRoutes);
 app.use("/api/categories", cors(corsOptions), category);
+app.use("/api/event", cors(corsOptions), eventRoutes);
 app.use("/api/banners", cors(corsOptions), bannerRoutes);
 
 // Function to list all endpoints
